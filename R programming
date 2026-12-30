@@ -1,0 +1,8 @@
+a <- 10
+class(a)
+b <- a
+class(b)
+c <- "R programming"
+class(c)
+d <- 5i
+class(d)
